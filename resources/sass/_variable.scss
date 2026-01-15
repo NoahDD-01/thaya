@@ -1,0 +1,233 @@
+// bootstrap customize variables
+$nav-link-font-size: "1.1rem";
+:root{
+    --logo--color : #009739;
+    --second--color : #f4d400;
+}
+
+$navbar-nav-link-padding-x: 1.2rem;
+$font-family-base: "Roboto", sans-serif;
+// $font-family-base: 'Noto Sans Myanmar', sans-serif;
+$navbar-light-hover-color: "#009739";
+$dropdown-border-color: "none";
+$dropdown-link-hover-bg: "transparent";
+$dropdown-link-hover-color: "#008b20";
+
+// #ffff00
+// #f4d400
+$dropdown-link-active-bg: "transparent";
+$warning: #f4d400;
+$black: #000;
+$dark: rgba(0, 0, 0, 0.4);
+$secondary: #b2b2b2c8;
+$success: #4e9a42;
+$navbar-light-toggler-icon-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path stroke='#eeee' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>");
+
+
+nav {
+    user-select: none;
+}
+.owl-container {
+    background-color: $dark;
+}
+
+.thaya-logo {
+    max-width: 200px;
+}
+.card-img-top:hover {
+    transform: scale(1.1);
+    transition: transform 0.5s;
+}
+.items-secondary {
+    background-color: $secondary;
+}
+
+.card-hover-title:hover{
+    color: green  !important;
+}
+
+.items-secondary:hover {
+    background-color: $success;
+    box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.11);
+    -webkit-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.11);
+    -moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.11);
+    transition: all ease-in-out 0.7s;
+
+    .readMoreBtn {
+        background-color: white;
+        color: black;
+    }
+}
+
+.para-font-size {
+    font-size: 18px;
+}
+
+.readMoreBtn {
+    color: white;
+}
+
+.dropdown-menu {
+    transform: translateX(4px);
+}
+
+.navbar a {
+    font-weight: 500;
+    color: black ;
+}
+
+.owl-prev,
+.owl-next {
+    font-size: 50px;
+    padding: 10px;
+    position: absolute;
+    bottom: 30%;
+    transform: translateY(-50%);
+}
+
+.owl-prev {
+    left: -50px;
+}
+
+.owl-next {
+    right: -50px;
+}
+
+#logo {
+    position: absolute;
+    right: 0;
+    top: 10%;
+    max-width: 200px;
+    transform: translateX(55px) rotate(270deg) translateY(10px);
+}
+.iso-img {
+    width: 150px;
+}
+
+.logo-mobile {
+    width: 200px;
+}
+
+.carousel-img {
+    height: 180px;
+}
+.detail-img:hover {
+    border: 1px solid white;
+}
+.product-img {
+    width: 400px;
+    height: 300px;
+}
+.news-img {
+    width: 300px;
+    height: 200px;
+}
+.thaya-map {
+    width: 600px;
+}
+
+.about-img{
+    width: 1000px;
+}
+
+.footer-text {
+    // left: 10%;
+    bottom: 10px;
+}
+
+footer {
+    .footer-items {
+        text-decoration: none;
+        color: white;
+        transition: color 0.6s ease-in-out;
+    }
+    .footer-items:hover {
+        color: var(--second--color);
+    }
+
+}
+
+@media (max-width: 1281px) {
+    .footer-text {
+        left: 15%;
+        bottom: 5px;
+    }
+}
+
+@media (max-width: 978px) {
+    .navbar {
+        background-color: #000;
+    }
+    .footer-text {
+        left: 15%;
+        bottom: 5px;
+    }
+}
+
+@media (max-width: 541px) {
+    .footer-text {
+        bottom: 5px;
+    }
+}
+
+@media (max-width: 415px) {
+    .iso-img {
+        width: 120px;
+    }
+    .footer-text {
+        left: 10%;
+        bottom: 5px;
+        font-size: 13px;
+    }
+    .product-img {
+        width: 300px;
+        height: 200px;
+    }
+    .news-img {
+        width: 250px;
+        height: 200px;
+    }
+    .thaya-map {
+        width: auto;
+    }
+}
+@media (max-width: 300px) {
+    .footer-text {
+        text-align: center;
+    }
+    .product-img {
+        width: 250px;
+        height: 200px;
+    }
+    .news-img {
+        width: 180px;
+        height: 200px;
+    }
+    .thaya-map {
+        width: auto;
+    }
+}
+
+$spacer: 1rem;
+$spacers: (
+    0: 0,
+    1: $spacer * 0.25,
+    2: $spacer * 0.5,
+    3: $spacer,
+    4: $spacer * 1.5,
+    5: $spacer * 3,
+    6: $spacer * 4,
+    7: $spacer * 5,
+    8: $spacer * 6,
+    9: $spacer * 7,
+    10: $spacer * 8,
+    11: $spacer * 9,
+    12: $spacer * 10,
+    13: $spacer * 11,
+    14: $spacer * 12,
+    15: $spacer * 13,
+    16: $spacer * 22,
+    17: $spacer * 24,
+    18: $spacer * 28,
+    19: $spacer * 30,
+);

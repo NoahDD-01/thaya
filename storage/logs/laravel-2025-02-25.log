@@ -1,0 +1,9 @@
+[2025-02-25 17:20:53] local.ERROR: There are no commands defined in the "app" namespace. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\NamespaceNotFoundException(code: 0): There are no commands defined in the \"app\" namespace. at /home/yae/Projects/Thaya25Feb_v4/vendor/symfony/console/Application.php:632)
+[stacktrace]
+#0 /home/yae/Projects/Thaya25Feb_v4/vendor/symfony/console/Application.php(683): Symfony\\Component\\Console\\Application->findNamespace()
+#1 /home/yae/Projects/Thaya25Feb_v4/vendor/symfony/console/Application.php(256): Symfony\\Component\\Console\\Application->find()
+#2 /home/yae/Projects/Thaya25Feb_v4/vendor/symfony/console/Application.php(168): Symfony\\Component\\Console\\Application->doRun()
+#3 /home/yae/Projects/Thaya25Feb_v4/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(200): Symfony\\Component\\Console\\Application->run()
+#4 /home/yae/Projects/Thaya25Feb_v4/artisan(35): Illuminate\\Foundation\\Console\\Kernel->handle()
+#5 {main}
+"} 
